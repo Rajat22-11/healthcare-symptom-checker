@@ -1,0 +1,31 @@
+.env
+.env.local
+__pycache__/
+*.pyc
+*.pyo
+.python-version
+*.env
+config.py
+secrets.py
+venv/
+env/
+.venv/
+.DS_Store
+healthcare-backend/.env
+# Node.js
+node_modules/
+.next/
+.pnpm-store/
+
+# Local logs
+next-dev.stdout.log
+next-dev.stderr.log
+
+# Lambda build artifacts (generated locally)
+lambda-build/
+lambda-deploy/
+lambda-backend.zip
+lambda-backend-posix.zip
+
+# SST
+.sst/
